@@ -21,7 +21,7 @@ Some codes can run only with the old version.
 * Recurrent neural network (RNN)
   * [chainer-char-rnn](https://github.com/yusuketomoto/chainer-char-rnn)
 * Variational autoencoder (VAE)
-  * [Variational AutoEncoder](https://github.com/RyotaKatoh/Variational-AutoEncoder)
+  * [Variational AutoEncoder](https://github.com/RyotaKatoh/chainer-Variational-AutoEncoder)
 * VGG
   * [chainer-imagenet-vgg](https://github.com/mitmul/chainer-imagenet-vgg)
 
