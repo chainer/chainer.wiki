@@ -1,8 +1,8 @@
 This is a list of external examples.
-Please notify us if you make a new example which uses Chainer.
+Please let us know if you make a new example which uses Chainer.
 We will add its link here.
 
-We don't ensure all examples can run with the latest version of Chainer.
+We don't guarantee all examples can run with the latest version of Chainer.
 Some codes can run only with the old version.
 
 # Examples
