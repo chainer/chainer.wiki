@@ -24,8 +24,8 @@ Some codes can run only with the old version.
   * [Variational AutoEncoder](https://github.com/RyotaKatoh/chainer-Variational-AutoEncoder)
 * VGG
   * [chainer-imagenet-vgg](https://github.com/mitmul/chainer-imagenet-vgg)
-* Machine Translation
-  * [chainer_encoder_decoder.py](https://gist.github.com/odashi/8d21f8fc23c075cd3042)
+* Machine Translation, word segmentation, and language model
+  * [odashi/chainer_examples](https://github.com/odashi/chainer_examples)
 
 # Tools and extensions
 
