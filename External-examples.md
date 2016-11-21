@@ -58,6 +58,7 @@ Some codes can run only with the old version.
 
 # Tools and extensions
 
+* [Deel; A High level deep neural network description language](https://github.com/uei/deel)
 * [chainer_imagenet_tools](https://github.com/shi3z/chainer_imagenet_tools)
 * [scikit-chainer](https://github.com/lucidfrontier45/scikit-chainer)
 * [chainer-libDNN](https://github.com/tochikuji/chainer-libDNN)
