@@ -1,3 +1,7 @@
+This is a list of papers found on arxiv.org that include the term "chainer". This is a work-in-progress list, so please let us know when you find a mistake or new paper that uses Chainer.
+
+This list is obtained from the search result using Google: https://www.google.com/search?q=chainer+site%3Aarxiv.org
+
 | Conference/Journal name | Paper title | PDF link | comments |
 |:------------------------|:------------|:---------|:---------|
 | Arxiv only |  Convolutional Neural Networks using Logarithmic Data Representation |  https://arxiv.org/pdf/1603.01025.pdf | |
