@@ -47,6 +47,7 @@ Some codes can run only with the old version.
 | Stacked Denoising Autoencoder | [tochikuji/chainer-libDNN](https://github.com/tochikuji/chainer-libDNN/blob/master/examples/mnist/SdA.py) |
 | Chainer Hands-on | [hido/chainer-handson](https://github.com/hido/chainer-handson/blob/master/chainer.ipynb) |
 | Recurrent Attention Model | [masaki-y/ram](https://github.com/masaki-y/ram) |
+| Fully Convolutional Networks | [wkentaro/fcn](https://github.com/wkentaro/fcn) |
 
 # Blog posts
 
