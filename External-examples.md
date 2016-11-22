@@ -48,6 +48,7 @@ Some codes can run only with the old version.
 | Chainer Hands-on | [hido/chainer-handson](https://github.com/hido/chainer-handson/blob/master/chainer.ipynb) |
 | Recurrent Attention Model | [masaki-y/ram](https://github.com/masaki-y/ram) |
 | Fully Convolutional Networks | [wkentaro/fcn](https://github.com/wkentaro/fcn) |
+| Generative Adversarial Networks with Denoising Feature Matching | [hvy/chainer-gan-denoising-feature-matching](https://github.com/hvy/chainer-gan-denoising-feature-matching) |
 
 # Blog posts
 
