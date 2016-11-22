@@ -49,6 +49,7 @@ Some codes can run only with the old version.
 | Recurrent Attention Model | [masaki-y/ram](https://github.com/masaki-y/ram) |
 | Fully Convolutional Networks | [wkentaro/fcn](https://github.com/wkentaro/fcn) |
 | Generative Adversarial Networks with Denoising Feature Matching | [hvy/chainer-gan-denoising-feature-matching](https://github.com/hvy/chainer-gan-denoising-feature-matching) |
+| Visualizing and Understanding Convolutional Networks | [hvy/chainer-visualization](https://github.com/hvy/chainer-visualization) |
 
 # Blog posts
 
