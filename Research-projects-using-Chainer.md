@@ -8,6 +8,7 @@ This list is obtained from the search result using Google: https://www.google.co
 | Arxiv only |  [PMI Matrix Approximations with Applications to Neural Language Modeling](https://arxiv.org/abs/1609.01235) | |
 | Arxiv only |  [Modeling the dynamics of human brain activity with recurrent neural networks](https://arxiv.org/abs/1606.03071) | |
 | Arxiv only |  [Networked Intelligence: Towards Autonomous Cyber Physical Systems](https://arxiv.org/abs/1606.04087) | |
+| Arxiv only |  [Temporal Generative Adversarial Nets](https://arxiv.org/abs/1611.06624) | |
 | CoNLL 2016 |  [context2vec: Learning Generic Context Embedding with Bidirectional LSTM](http://u.cs.biu.ac.il/%7Emelamuo/publications/context2vec_conll16.pdf) | |
 |  CoNLL 2016  | [Mixing Dirichlet Topic Models and Word Embeddings to Make lda2vec](https://arxiv.org/abs/1605.02019) | |
 |  ECCV 2016 Workshop  | [Deep Impression: Audiovisual Deep Residual Networks for Multimodal Apparent Personality Trait Recognition](https://arxiv.org/abs/1609.05119) | “3rd place in Looking at People ECCV Challenge”|
