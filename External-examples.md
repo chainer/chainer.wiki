@@ -52,6 +52,7 @@ Some codes can run only with the old version.
 | Visualizing and Understanding Convolutional Networks | [hvy/chainer-visualization](https://github.com/hvy/chainer-visualization) |
 | Chainer GAN Trainer | [hvy/chainer-gan-trainer](https://github.com/hvy/chainer-gan-trainer) |
 | QRNN | [jekbradbury/qrnn.py](http://metamind.io/research/new-neural-network-building-block-allows-faster-and-more-accurate-text-understanding/) |
+| Deep Feature Interpolation for Image Content Changes | [dsanno/chainer-dfi](https://github.com/dsanno/chainer-dfi) |
 
 # Blog posts
 
