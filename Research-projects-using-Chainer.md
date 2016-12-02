@@ -1,14 +1,15 @@
 This is a list of papers found on arxiv.org that include the term "chainer". This is a work-in-progress list, so please let us know when you find a mistake or new paper that uses Chainer.
 
-This list is obtained from the search result using Google: https://www.google.com/search?q=chainer+site%3Aarxiv.org
+The initial list is obtained from the search result using Google: https://www.google.com/search?q=chainer+site%3Aarxiv.org
 
 | Conference | Paper title | comments |
 |:------------------------|:------------|:---------|
-| Arxiv only |  [Convolutional Neural Networks using Logarithmic Data Representation](https://arxiv.org/abs/1603.01025)| |
-| Arxiv only |  [PMI Matrix Approximations with Applications to Neural Language Modeling](https://arxiv.org/abs/1609.01235) | |
-| Arxiv only |  [Modeling the dynamics of human brain activity with recurrent neural networks](https://arxiv.org/abs/1606.03071) | |
-| Arxiv only |  [Networked Intelligence: Towards Autonomous Cyber Physical Systems](https://arxiv.org/abs/1606.04087) | |
 | Arxiv only |  [Temporal Generative Adversarial Nets](https://arxiv.org/abs/1611.06624) | |
+| Arxiv only |  [PMI Matrix Approximations with Applications to Neural Language Modeling](https://arxiv.org/abs/1609.01235) | |
+| Arxiv only |  [Networked Intelligence: Towards Autonomous Cyber Physical Systems](https://arxiv.org/abs/1606.04087) | |
+| Arxiv only |  [Modeling the dynamics of human brain activity with recurrent neural networks](https://arxiv.org/abs/1606.03071) | |
+| Arxiv only |  [A Deep-Learning Approach for Operation of an Automated Realtime Flare Forecast](https://arxiv.org/abs/1606.01587) | |
+| Arxiv only |  [Convolutional Neural Networks using Logarithmic Data Representation](https://arxiv.org/abs/1603.01025)| |
 | CoNLL 2016 |  [context2vec: Learning Generic Context Embedding with Bidirectional LSTM](http://u.cs.biu.ac.il/%7Emelamuo/publications/context2vec_conll16.pdf) | |
 |  CoNLL 2016  | [Mixing Dirichlet Topic Models and Word Embeddings to Make lda2vec](https://arxiv.org/abs/1605.02019) | |
 |  ECCV 2016 Workshop  | [Deep Impression: Audiovisual Deep Residual Networks for Multimodal Apparent Personality Trait Recognition](https://arxiv.org/abs/1609.05119) | “3rd place in Looking at People ECCV Challenge”|
@@ -16,7 +17,7 @@ This list is obtained from the search result using Google: https://www.google.co
 |  EMNLP 2016  | [Incorporating Discrete Translation Lexicons into Neural Machine Translation](https://arxiv.org/abs/1606.02006) | |
 |  EMNLP 2016  | [Controlling Output Length in Neural Encoder-Decoders](https://arxiv.org/abs/1609.09552) | |
 |  ICLR 2016  | [Learning Representations Using Complex-Valued Nets](https://arxiv.org/abs/1511.06351) | |
-|  ICLR 2017  | [Dynamic Coattention Networks For Qustion Answering](https://arxiv.org/abs/1611.01604) | | 
+|  ICLR 2017 under review  | [Dynamic Coattention Networks For Qustion Answering](https://arxiv.org/abs/1611.01604) | | 
 |  ICLR 2017 under review  | [SqueezeNet: AlexNet-level Accuracy with 50x Fewer Parameters and < 0.5MB Model Size](https://arxiv.org/abs/1602.07360) | |
 |  ICLR 2017 under review  | [Quasi-Recurrent Neural Networks](https://arxiv.org/abs/1611.01576) |  |
 |  NIPS 2016 Workshop  | [f-GAN: Training Generative Neural Samplers using Variational Divergence Minimization](https://arxiv.org/abs/1606.00709) | |
