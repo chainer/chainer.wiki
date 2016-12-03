@@ -1,16 +1,18 @@
 This is a list of papers found on arxiv.org that include the term "chainer". This is a work-in-progress list, so please let us know when you find a mistake or new paper that uses Chainer.
 
-The initial list is obtained from the search result using Google: https://www.google.com/search?q=chainer+site%3Aarxiv.org
+The initial list is obtained from the search result using Google: https://www.google.com/search?q=chainer+site%3Aarxiv.org. Some are added via personal communication, etc.
 
 | Conference | Paper title | comments |
 |:------------------------|:------------|:---------|
-| Arxiv only |  [Temporal Generative Adversarial Nets](https://arxiv.org/abs/1611.06624) | |
-| Arxiv only |  [PMI Matrix Approximations with Applications to Neural Language Modeling](https://arxiv.org/abs/1609.01235) | |
-| Arxiv only |  [Neural Tree Indexers for Text Understanding](https://arxiv.org/abs/1607.04492) | |
-| Arxiv only |  [Networked Intelligence: Towards Autonomous Cyber Physical Systems](https://arxiv.org/abs/1606.04087) | |
-| Arxiv only |  [Modeling the dynamics of human brain activity with recurrent neural networks](https://arxiv.org/abs/1606.03071) | |
-| Arxiv only |  [A Deep-Learning Approach for Operation of an Automated Realtime Flare Forecast](https://arxiv.org/abs/1606.01587) | |
-| Arxiv only |  [Convolutional Neural Networks using Logarithmic Data Representation](https://arxiv.org/abs/1603.01025)| |
+| arXiv only |  [Temporal Generative Adversarial Nets](https://arxiv.org/abs/1611.06624) | |
+| arXiv only |  [Reasoning with Memory Augmented Neural Networks for Language Comprehension](https://arxiv.org/abs/1610.06454) | |
+| arXiv only |  [PMI Matrix Approximations with Applications to Neural Language Modeling](https://arxiv.org/abs/1609.01235) | |
+| arXiv only |  [Neural Tree Indexers for Text Understanding](https://arxiv.org/abs/1607.04492) | |
+| arXiv only |  [Neural Semantic Encoders](https://arxiv.org/abs/1607.04315) | |
+| arXiv only |  [Networked Intelligence: Towards Autonomous Cyber Physical Systems](https://arxiv.org/abs/1606.04087) | |
+| arXiv only |  [Modeling the dynamics of human brain activity with recurrent neural networks](https://arxiv.org/abs/1606.03071) | |
+| arXiv only |  [A Deep-Learning Approach for Operation of an Automated Realtime Flare Forecast](https://arxiv.org/abs/1606.01587) | |
+| arXiv only |  [Convolutional Neural Networks using Logarithmic Data Representation](https://arxiv.org/abs/1603.01025)| |
 | CoNLL 2016 |  [context2vec: Learning Generic Context Embedding with Bidirectional LSTM](http://u.cs.biu.ac.il/%7Emelamuo/publications/context2vec_conll16.pdf) | |
 |  CoNLL 2016  | [Mixing Dirichlet Topic Models and Word Embeddings to Make lda2vec](https://arxiv.org/abs/1605.02019) | |
 |  ECCV 2016 Workshop  | [Deep Impression: Audiovisual Deep Residual Networks for Multimodal Apparent Personality Trait Recognition](https://arxiv.org/abs/1609.05119) | “3rd place in Looking at People ECCV Challenge”|
