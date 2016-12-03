@@ -6,6 +6,7 @@ The initial list is obtained from the search result using Google: https://www.go
 |:------------------------|:------------|:---------|
 | Arxiv only |  [Temporal Generative Adversarial Nets](https://arxiv.org/abs/1611.06624) | |
 | Arxiv only |  [PMI Matrix Approximations with Applications to Neural Language Modeling](https://arxiv.org/abs/1609.01235) | |
+| Arxiv only |  [Neural Tree Indexers for Text Understanding](https://arxiv.org/abs/1607.04492) | |
 | Arxiv only |  [Networked Intelligence: Towards Autonomous Cyber Physical Systems](https://arxiv.org/abs/1606.04087) | |
 | Arxiv only |  [Modeling the dynamics of human brain activity with recurrent neural networks](https://arxiv.org/abs/1606.03071) | |
 | Arxiv only |  [A Deep-Learning Approach for Operation of an Automated Realtime Flare Forecast](https://arxiv.org/abs/1606.01587) | |
