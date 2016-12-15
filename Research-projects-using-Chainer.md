@@ -17,8 +17,9 @@ The initial list is obtained from the search result using Google: https://www.go
 |  CoNLL 2016  | [Mixing Dirichlet Topic Models and Word Embeddings to Make lda2vec](https://arxiv.org/abs/1605.02019) | | |
 |  ECCV 2016 Workshop  | [Deep Impression: Audiovisual Deep Residual Networks for Multimodal Apparent Personality Trait Recognition](https://arxiv.org/abs/1609.05119) | | “3rd place in Looking at People ECCV Challenge” |
 |  ECCV 2016 Workshop  | [Learning Joint Representations of Videos and Sentences with Web Image Search](https://arxiv.org/abs/1608.02367) | | |
-|  EMNLP 2016  | [Incorporating Discrete Translation Lexicons into Neural Machine Translation](https://arxiv.org/abs/1606.02006) | | |
-|  EMNLP 2016  | [Controlling Output Length in Neural Encoder-Decoders](https://arxiv.org/abs/1609.09552) | | |
+| EMNLP 2016 | [Incorporating Discrete Translation Lexicons into Neural Machine Translation](https://arxiv.org/abs/1606.02006) | | |
+| EMNLP 2016 | [Controlling Output Length in Neural Encoder-Decoders](https://arxiv.org/abs/1609.09552) | | |
+| EMNLP 2016 | [Insertion Position Selection Model for Flexible Non-Terminals in Dependency Tree-to-Tree Machine Translation](http://www.aclweb.org/anthology/D16-1247) | | |
 |  ICLR 2016  | [Learning Representations Using Complex-Valued Nets](https://arxiv.org/abs/1511.06351) | | |
 |  ICLR 2017 under review  | [Dynamic Coattention Networks For Qustion Answering](https://arxiv.org/abs/1611.01604) | | |
 |  ICLR 2017 under review  | [SqueezeNet: AlexNet-level Accuracy with 50x Fewer Parameters and < 0.5MB Model Size](https://arxiv.org/abs/1602.07360) | | |
@@ -30,3 +31,7 @@ The initial list is obtained from the search result using Google: https://www.go
 |  Space Weather 2016  | [A Deep-Learning Approach for Operation of an Automated Realtime Flare Forecast](https://arxiv.org/abs/1606.01587) | | |
 | NAACL 2016 | [Dynamic Entity Representation with Max-pooling Improves Machine Reading](http://aclweb.org/anthology/N/N16/N16-1099.pdf) | | |
 | SemEval 2016 | [Feature-based Model versus Convolutional Neural Network for Stance Detection](http://aclweb.org/anthology/S/S16/S16-1065.pdf) | | |
+| ACL 2016 | [Cross-Lingual Image Caption Generation](https://www.aclweb.org/anthology/P/P16/P16-1168.pdf) | | |
+| ACL 2016 | [Composing Distributed Representations of Relational Patterns](http://www.aclweb.org/anthology/P16-1215) | | |
+| ACL 2016 | [Generating Natural Language Descriptions for Semantic Representations of Human Brain Activity](https://www.aclweb.org/anthology/P/P16/P16-3004.pdf) | | |
+| 
