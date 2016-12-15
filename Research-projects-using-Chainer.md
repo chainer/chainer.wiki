@@ -34,4 +34,4 @@ The initial list is obtained from the search result using Google: https://www.go
 | ACL 2016 | [Cross-Lingual Image Caption Generation](https://www.aclweb.org/anthology/P/P16/P16-1168.pdf) | | |
 | ACL 2016 | [Composing Distributed Representations of Relational Patterns](http://www.aclweb.org/anthology/P16-1215) | | |
 | ACL 2016 | [Generating Natural Language Descriptions for Semantic Representations of Human Brain Activity](https://www.aclweb.org/anthology/P/P16/P16-3004.pdf) | | |
-| 
+| WMT 2016 | [MetaMind Neural Machine Translation System for WMT 2016](https://aclweb.org/anthology/W/W16/W16-2308.pdf) | | |
