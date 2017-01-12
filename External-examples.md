@@ -53,6 +53,7 @@ Some codes can run only with the old version.
 | Chainer GAN Trainer | [hvy/chainer-gan-trainer](https://github.com/hvy/chainer-gan-trainer) |
 | QRNN | [jekbradbury/qrnn.py](http://metamind.io/research/new-neural-network-building-block-allows-faster-and-more-accurate-text-understanding/) |
 | Deep Feature Interpolation for Image Content Changes | [dsanno/chainer-dfi](https://github.com/dsanno/chainer-dfi) |
+| SegNet | [mitmul/chainer-segnet](https://github.com/mitmul/chainer-segnet) |
 
 # Blog posts
 
