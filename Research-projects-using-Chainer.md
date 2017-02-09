@@ -24,7 +24,7 @@ The initial list is obtained from the search result using Google: https://www.go
 |  ICLR 2017 under review  | [Dynamic Coattention Networks For Qustion Answering](https://arxiv.org/abs/1611.01604) | | |
 |  ICLR 2017 under review  | [SqueezeNet: AlexNet-level Accuracy with 50x Fewer Parameters and < 0.5MB Model Size](https://arxiv.org/abs/1602.07360) | | |
 |  ICLR 2017 under review  | [Quasi-Recurrent Neural Networks](https://arxiv.org/abs/1611.01576) | | |
-|  ICLR 2017  | [Steerable CNNs](https://arxiv.org/abs/1612.08498) | | |
+|  ICLR 2017  | [Steerable CNNs](https://arxiv.org/abs/1612.08498) | | Chainer is not referred in the paper, but the authors kindly informed us.|
 |  NIPS 2016 Workshop  | [f-GAN: Training Generative Neural Samplers using Variational Divergence Minimization](https://arxiv.org/abs/1606.00709) | | |
 |  OPT 2016  | [QSGD: Randomized Quantization for Communication-Optimal Stochastic Gradient Descent](https://arxiv.org/abs/1610.02132) | | |
 |  PETRA 2016  | [Evaluation of Deep Learning based Pose Estimation for Sign Language Recognition](https://arxiv.org/abs/1602.09065) | | |
@@ -36,4 +36,4 @@ The initial list is obtained from the search result using Google: https://www.go
 | ACL 2016 | [Composing Distributed Representations of Relational Patterns](http://www.aclweb.org/anthology/P16-1215) | | |
 | ACL 2016 | [Generating Natural Language Descriptions for Semantic Representations of Human Brain Activity](https://www.aclweb.org/anthology/P/P16/P16-3004.pdf) | | |
 | WMT 2016 | [MetaMind Neural Machine Translation System for WMT 2016](https://aclweb.org/anthology/W/W16/W16-2308.pdf) | | |
-| ICML 2016 | [Group Equivariant Convolutional Networks](https://arxiv.org/abs/1602.07576) | | |
+| ICML 2016 | [Group Equivariant Convolutional Networks](https://arxiv.org/abs/1602.07576) | | Chainer is not referred in the paper, but the authors kindly informed us.|
