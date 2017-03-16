@@ -54,6 +54,9 @@ Some codes can run only with the old version.
 | QRNN | [jekbradbury/qrnn.py](http://metamind.io/research/new-neural-network-building-block-allows-faster-and-more-accurate-text-understanding/) |
 | Deep Feature Interpolation for Image Content Changes | [dsanno/chainer-dfi](https://github.com/dsanno/chainer-dfi) |
 | SegNet | [mitmul/chainer-segnet](https://github.com/mitmul/chainer-segnet) |
+| WGAN | [musyoku/wasserstein-gan](https://github.com/musyoku/wasserstein-gan) |
+| IMSAT | [weihua916/imsat](https://github.com/weihua916/imsat) |
+| LSGAN | [musyoku/LSGAN](https://github.com/musyoku/LSGAN) |
 
 # Blog posts
 
