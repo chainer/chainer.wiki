@@ -4,6 +4,7 @@ The initial list is obtained from the search result using Google: https://www.go
 
 | Conference | Paper title | Codes | comments |
 |:-----------|:------------|:------|:---------|
+| arXiv only |  [GP-GAN: Towards Realistic High-Resolution Image Blending](https://arxiv.org/abs/1703.07195) | https://github.com/wuhuikai/GP-GAN?utm_content=bufferc3290&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer | |
 | arXiv only |  [Temporal Generative Adversarial Nets](https://arxiv.org/abs/1611.06624) | | |
 | arXiv only |  [Reasoning with Memory Augmented Neural Networks for Language Comprehension](https://arxiv.org/abs/1610.06454) | | |
 | arXiv only |  [PMI Matrix Approximations with Applications to Neural Language Modeling](https://arxiv.org/abs/1609.01235) | | |
