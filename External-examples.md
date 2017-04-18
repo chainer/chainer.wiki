@@ -57,6 +57,10 @@ Some codes can run only with the old version.
 | WGAN | [musyoku/wasserstein-gan](https://github.com/musyoku/wasserstein-gan) |
 | IMSAT | [weihua916/imsat](https://github.com/weihua916/imsat) |
 | LSGAN | [musyoku/LSGAN](https://github.com/musyoku/LSGAN) |
+| SSD | [Hakuyume/chainer-ssd](https://github.com/Hakuyume/chainer-ssd) |
+| YOLOv2 | [leetenki/YOLOv2](https://github.com/leetenki/YOLOv2) |
+| YOLOtiny_v2 | [leetenki/YOLOtiny_v2](https://github.com/leetenki/YOLOtiny_v2_chainer) |
+
 
 # Blog posts
 
