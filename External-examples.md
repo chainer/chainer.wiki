@@ -6,29 +6,41 @@ We don't guarantee all examples can run with the latest version of Chainer.
 Some codes can run only with the old version.
 
 # Examples
+| Method | Codes |
+|:--------|:------|
+| Chainer Hands-on | [hido/chainer-handson](https://github.com/hido/chainer-handson/blob/master/chainer.ipynb) |
+| Recurrent neural network (RNN) | [yusuketomoto/chainer-char-rnn](https://github.com/yusuketomoto/chainer-char-rnn) |
+| Fast R-CNN | [mitmul/chainer-fast-rcnn](https://github.com/mitmul/chainer-fast-rcnn) |
+| Fast R-CNN | [apple2373/chainer-simple-fast-rnn](https://github.com/apple2373/chainer-simple-fast-rnn) |
+| Faster R-CNN | [mitmul/chainer-faster-rcnn](https://github.com/mitmul/chainer-faster-rcnn) |
+| QRNN | [jekbradbury/qrnn.py](http://metamind.io/research/new-neural-network-building-block-allows-faster-and-more-accurate-text-understanding/) |
+| Siamese Network | [mitmul/chainer-siamese](https://github.com/mitmul/chainer-siamese) |
+| Support Vector Machine (SVM) | [mitmul/chainer-svm](https://github.com/mitmul/chainer-svm) |
+| Group Equivariant Convolutional Neural Networks | [tscohen/GrouPy](https://github.com/tscohen/GrouPy) |
 
+
+## NLP
+| Method | Codes |
+|:--------|:------|
+| Machine Translation, word segmentation, and language model | [odashi/chainer_examples](https://github.com/odashi/chainer_examples) |
+| RNN Language Model | [odashi/chainer_rnnlm.py](https://gist.github.com/odashi/0d6e259abcc14f2d2d28) |
+| Neural Encoder-Decoder Machine Translation | [odashi/chainer_encoder_decoder.py](https://gist.github.com/odashi/8d21f8fc23c075cd3042) |
+| LSTM variants | [prajdabre/chainer_examples](https://github.com/prajdabre/chainer_examples/blob/master/chainer-1.5/LSTMVariants.py) |
+
+## Vision
 | Method | Codes |
 |:--------|:------|
 | Cifar10 | [mitmul/chainer-cifar10](https://github.com/mitmul/chainer-cifar10) |
 | Deep pose | [mitmul/DeepPose](https://github.com/mitmul/deeppose) |
-| Deep Q-Network (DQN) | [ugo-nama-kun/DQN-chainer](https://github.com/ugo-nama-kun/DQN-chainer) |
 | Image super-resolution | [mrkn/chainer-srcnn](https://github.com/mrkn/chainer-srcnn) |
 | Image super-resolution | [Hi-king/chainer_superresolution](https://github.com/Hi-king/chainer_superresolution) |
 | Overfeat | [darashi/chainer-example-overfeat-classify](https://github.com/darashi/chainer-example-overfeat-classify) |
-| Recurrent neural network (RNN) | [yusuketomoto/chainer-char-rnn](https://github.com/yusuketomoto/chainer-char-rnn) |
 | Variational autoencoder (VAE) | [RyotaKatoh/chainer-Variational-AutoEncoder](https://github.com/RyotaKatoh/chainer-Variational-AutoEncoder) |
 | VGG | [mitmul/chainer-imagenet-vgg](https://github.com/mitmul/chainer-imagenet-vgg) |
-| Machine Translation, word segmentation, and language model | [odashi/chainer_examples](https://github.com/odashi/chainer_examples) |
 | ResNet | [yasunorikudo/chainer-ResNet](https://github.com/yasunorikudo/chainer-ResNet) |
 | DenseNet | [yasunorikudo/chainer-DenseNet](https://github.com/yasunorikudo/chainer-DenseNet) |
 | ResDrop | [yasunorikudo/chainer-ResDrop](https://github.com/yasunorikudo/chainer-ResDrop) |
 | Convolution Filter Visualization | [mitmul/chainer-conv-vis](https://github.com/mitmul/chainer-conv-vis) |
-| Siamese Network | [mitmul/chainer-siamese](https://github.com/mitmul/chainer-siamese) |
-| Support Vector Machine (SVM) | [mitmul/chainer-svm](https://github.com/mitmul/chainer-svm) |
-| Fast R-CNN | [mitmul/chainer-fast-rcnn](https://github.com/mitmul/chainer-fast-rcnn) |
-| Fast R-CNN | [apple2373/chainer-simple-fast-rnn](https://github.com/apple2373/chainer-simple-fast-rnn) |
-| Faster R-CNN | [mitmul/chainer-faster-rcnn](https://github.com/mitmul/chainer-faster-rcnn) |
-| Group Equivariant Convolutional Neural Networks | [tscohen/GrouPy](https://github.com/tscohen/GrouPy) |
 | Perceptual Losses for Real-Time Style Transfer and Super-Resolution | [yusuketomoto/chainer-fast-neuralstyle](https://github.com/yusuketomoto/chainer-fast-neuralstyle) |
 | illustration2vec | [rezoo/illustration2vec](https://github.com/rezoo/illustration2vec) |
 | StyleNet (A Neural Algorithm of Artistic Style) | [apple2373/chainer_stylenet](https://github.com/apple2373/chainer_stylenet) |
@@ -41,29 +53,33 @@ Some codes can run only with the old version.
 | Deep Convolutional Generative Adversarial Network (DCGAN) | [mattya/chainer-DCGAN](https://github.com/mattya/chainer-DCGAN) |
 | Fluid simulation | [mattya/chainer-fluid](https://github.com/mattya/chainer-fluid) |
 | Convolutional Autoencoder | [ktnyt/chainer_ca.py](https://gist.github.com/ktnyt/58e015dd9ff33049da5a) |
-| RNN Language Model | [odashi/chainer_rnnlm.py](https://gist.github.com/odashi/0d6e259abcc14f2d2d28) |
-| Neural Encoder-Decoder Machine Translation | [odashi/chainer_encoder_decoder.py](https://gist.github.com/odashi/8d21f8fc23c075cd3042) |
-| LSTM variants | [prajdabre/chainer_examples](https://github.com/prajdabre/chainer_examples/blob/master/chainer-1.5/LSTMVariants.py) |
 | Stacked Denoising Autoencoder | [tochikuji/chainer-libDNN](https://github.com/tochikuji/chainer-libDNN/blob/master/examples/mnist/SdA.py) |
-| Chainer Hands-on | [hido/chainer-handson](https://github.com/hido/chainer-handson/blob/master/chainer.ipynb) |
 | Recurrent Attention Model | [masaki-y/ram](https://github.com/masaki-y/ram) |
 | Fully Convolutional Networks | [wkentaro/fcn](https://github.com/wkentaro/fcn) |
 | Generative Adversarial Networks with Denoising Feature Matching | [hvy/chainer-gan-denoising-feature-matching](https://github.com/hvy/chainer-gan-denoising-feature-matching) |
 | Visualizing and Understanding Convolutional Networks | [hvy/chainer-visualization](https://github.com/hvy/chainer-visualization) |
 | Chainer GAN Trainer | [hvy/chainer-gan-trainer](https://github.com/hvy/chainer-gan-trainer) |
-| QRNN | [jekbradbury/qrnn.py](http://metamind.io/research/new-neural-network-building-block-allows-faster-and-more-accurate-text-understanding/) |
 | Deep Feature Interpolation for Image Content Changes | [dsanno/chainer-dfi](https://github.com/dsanno/chainer-dfi) |
 | SegNet | [mitmul/chainer-segnet](https://github.com/mitmul/chainer-segnet) |
 | WGAN | [musyoku/wasserstein-gan](https://github.com/musyoku/wasserstein-gan) |
 | IMSAT | [weihua916/imsat](https://github.com/weihua916/imsat) |
-| LSGAN | [musyoku/LSGAN](https://github.com/musyoku/LSGAN) |
-| BEGAN | [musyoku/began](https://github.com/musyoku/began) |
 | SSD | [Hakuyume/chainer-ssd](https://github.com/Hakuyume/chainer-ssd) |
 | YOLOv2 | [leetenki/YOLOv2](https://github.com/leetenki/YOLOv2) |
 | YOLOtiny_v2 | [leetenki/YOLOtiny_v2](https://github.com/leetenki/YOLOtiny_v2_chainer) |
 | Deformable-conv |[deformable-conv](https://github.com/yuyu2172/deformable-conv) |
 | chainercv | [chainercv](https://github.com/pfnet/chainercv) |
-| rcnn-text-classification | [rcnn-text-classification](knok/rcnn-text-classification) |
+
+
+## Reinforcement Learning
+| Deep Q-Network (DQN) | [ugo-nama-kun/DQN-chainer](https://github.com/ugo-nama-kun/DQN-chainer) |
+
+## musyoku
+| Method | Codes |
+|:--------|:------|
+| LSGAN | [musyoku/LSGAN](https://github.com/musyoku/LSGAN) |
+| BEGAN | [musyoku/began](https://github.com/musyoku/began) |
+| LSGAN | [musyoku/LSGAN](https://github.com/musyoku/LSGAN) |
+| BEGAN | [musyoku/began](https://github.com/musyoku/began) |
 | adversarial-autoencoder |  [adversarial-autoencoder](https://github.com/musyoku/adversarial-autoencoder) |
 | chainer-dfi | [dsanno/chainer-dfi](https://github.com/dsanno/chainer-dfi) |
 | chainer-VAE | [chainer-VAE](https://github.com/crcrpar/chainer-VAE) |
@@ -81,6 +97,9 @@ Some codes can run only with the old version.
 | minibatch_discrimination | [musyoku/minibatch_discrimination](https://github.com/musyoku/minibatch_discrimination) | 
 | VAE | [musyoku/variational-autoencoder](https://github.com/musyoku/variational-autoencoder) |
 | bootstrapped-dqn | [musyoku/bootstrapped-dqn](https://github.com/musyoku/bootstrapped-dqn) |
+
+
+
 
 
 # Blog posts
