@@ -57,9 +57,30 @@ Some codes can run only with the old version.
 | WGAN | [musyoku/wasserstein-gan](https://github.com/musyoku/wasserstein-gan) |
 | IMSAT | [weihua916/imsat](https://github.com/weihua916/imsat) |
 | LSGAN | [musyoku/LSGAN](https://github.com/musyoku/LSGAN) |
+| BEGAN | [musyoku/began](https://github.com/musyoku/began) |
 | SSD | [Hakuyume/chainer-ssd](https://github.com/Hakuyume/chainer-ssd) |
 | YOLOv2 | [leetenki/YOLOv2](https://github.com/leetenki/YOLOv2) |
 | YOLOtiny_v2 | [leetenki/YOLOtiny_v2](https://github.com/leetenki/YOLOtiny_v2_chainer) |
+| Deformable-conv |[deformable-conv](https://github.com/yuyu2172/deformable-conv) |
+| chainercv | [chainercv](https://github.com/pfnet/chainercv) |
+| rcnn-text-classification | [rcnn-text-classification](knok/rcnn-text-classification) |
+| adversarial-autoencoder |  [adversarial-autoencoder](https://github.com/musyoku/adversarial-autoencoder) |
+| chainer-dfi | [dsanno/chainer-dfi](https://github.com/dsanno/chainer-dfi) |
+| chainer-VAE | [chainer-VAE]https://github.com/crcrpar/chainer-VAE) |
+| wavenet | [wavenet](https://github.com/musyoku/wavenet) |
+| chainer-sequential | [chainer-sequential](https://github.com/musyoku/chainer-sequential) |
+| IMSAT | [musyoku/IMSAT](https://github.com/musyoku/IMSAT) |
+| unrolled-gan| [musyoku/unrolled-gan](https://github.com/musyoku/unrolled-gan) |
+| improved-gan | [musyoku/improved-gan](https://github.com/musyoku/improved-gan)|
+| mnist-oneshot | [musyoku/mnist-oneshot](https://github.com/musyoku/mnist-oneshot) |
+| adgm | [musyoku/adgm](https://github.com/musyoku/adgm) |
+| VAT | [musyoku/vat](https://github.com/musyoku/vat) |
+| DDGM | [musyoku/ddgm](https://github.com/musyoku/ddgm) |
+| recurrent-batch-normalization | [musyoku/recurrent-batch-normalization](https://github.com/musyoku/recurrent-batch-normalization) |
+| weight-normalization | [musyoku/weight-normalization](https://github.com/musyoku/weight-normalization) |
+| minibatch_discrimination | [musyoku/minibatch_discrimination](https://github.com/musyoku/minibatch_discrimination) | 
+| VAE | [musyoku/variational-autoencoder](https://github.com/musyoku/variational-autoencoder) |
+| bootstrapped-dqn | [musyoku/bootstrapped-dqn](https://github.com/musyoku/bootstrapped-dqn) |
 
 
 # Blog posts
