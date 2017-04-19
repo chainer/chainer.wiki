@@ -71,6 +71,8 @@ Some codes can run only with the old version.
 
 
 ## Reinforcement Learning
+| Method | Codes |
+|:--------|:------|
 | Deep Q-Network (DQN) | [ugo-nama-kun/DQN-chainer](https://github.com/ugo-nama-kun/DQN-chainer) |
 
 ## musyoku
