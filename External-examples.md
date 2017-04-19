@@ -66,7 +66,7 @@ Some codes can run only with the old version.
 | rcnn-text-classification | [rcnn-text-classification](knok/rcnn-text-classification) |
 | adversarial-autoencoder |  [adversarial-autoencoder](https://github.com/musyoku/adversarial-autoencoder) |
 | chainer-dfi | [dsanno/chainer-dfi](https://github.com/dsanno/chainer-dfi) |
-| chainer-VAE | [chainer-VAE]https://github.com/crcrpar/chainer-VAE) |
+| chainer-VAE | [chainer-VAE](https://github.com/crcrpar/chainer-VAE) |
 | wavenet | [wavenet](https://github.com/musyoku/wavenet) |
 | chainer-sequential | [chainer-sequential](https://github.com/musyoku/chainer-sequential) |
 | IMSAT | [musyoku/IMSAT](https://github.com/musyoku/IMSAT) |
