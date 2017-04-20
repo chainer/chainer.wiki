@@ -27,7 +27,8 @@ Some codes can run only with the old version.
 | Neural Encoder-Decoder Machine Translation | [odashi/chainer_encoder_decoder.py](https://gist.github.com/odashi/8d21f8fc23c075cd3042) |
 | LSTM variants | [prajdabre/chainer_examples](https://github.com/prajdabre/chainer_examples/blob/master/chainer-1.5/LSTMVariants.py) |
 
-## Vision
+## Computer Vision
+
 | Method | Codes |
 |:--------|:------|
 | Cifar10 | [mitmul/chainer-cifar10](https://github.com/mitmul/chainer-cifar10) |
