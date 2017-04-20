@@ -96,8 +96,6 @@ Some codes can run only with the old version.
 | weight-normalization | [musyoku/weight-normalization](https://github.com/musyoku/weight-normalization) |
 | minibatch_discrimination | [musyoku/minibatch_discrimination](https://github.com/musyoku/minibatch_discrimination) | 
 | VAE | [musyoku/variational-autoencoder](https://github.com/musyoku/variational-autoencoder) |
-| bootstrapped-dqn | [musyoku/bootstrapped-dqn](https://github.com/musyoku/bootstrapped-dqn) |
-
 
 
 
