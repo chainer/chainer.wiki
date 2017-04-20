@@ -80,8 +80,6 @@ Some codes can run only with the old version.
 |:--------|:------|
 | LSGAN | [musyoku/LSGAN](https://github.com/musyoku/LSGAN) |
 | BEGAN | [musyoku/began](https://github.com/musyoku/began) |
-| LSGAN | [musyoku/LSGAN](https://github.com/musyoku/LSGAN) |
-| BEGAN | [musyoku/began](https://github.com/musyoku/began) |
 | adversarial-autoencoder |  [adversarial-autoencoder](https://github.com/musyoku/adversarial-autoencoder) |
 | chainer-dfi | [dsanno/chainer-dfi](https://github.com/dsanno/chainer-dfi) |
 | chainer-VAE | [chainer-VAE](https://github.com/crcrpar/chainer-VAE) |
