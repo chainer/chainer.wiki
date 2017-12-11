@@ -26,6 +26,8 @@ Some codes can run only with the old version.
 | RNN Language Model | [odashi/chainer_rnnlm.py](https://gist.github.com/odashi/0d6e259abcc14f2d2d28) |
 | Neural Encoder-Decoder Machine Translation | [odashi/chainer_encoder_decoder.py](https://gist.github.com/odashi/8d21f8fc23c075cd3042) |
 | LSTM variants | [prajdabre/chainer_examples](https://github.com/prajdabre/chainer_examples/blob/master/chainer-1.5/LSTMVariants.py) |
+| LSTM encoder-decoder with attention mechanism | [mlpnlp/mlpnlp-nmt](https://github.com/mlpnlp/mlpnlp-nmt) |
+| End-to-end memory networks | [unnonouno/chainer-memnn](https://github.com/unnonouno/chainer-memnn) |
 
 ## Computer Vision
 
