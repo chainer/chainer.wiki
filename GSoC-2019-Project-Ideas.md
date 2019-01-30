@@ -1,7 +1,5 @@
 Google Summer of Code
 
-Reference: [Shogun example from 2018](https://github.com/numfocus/gsoc/blob/master/2018/ideas-list-shogun.md)
-
 # Expand the Knowledge Base
 
 ## Potential Mentors
