@@ -2,6 +2,10 @@ Google Summer of Code
 
 # Expand the Knowledge Base
 
+Assist in the updating of the Chainer documentation, which emphasis on improving the documentation within the code, such as the [function and link descriptions](https://github.com/chainer/chainer/issues/2182) and [chains documentation](https://github.com/chainer/chainer/issues/5039).
+
+Add additional examples to the Chainer zoo by looking at recent papers or popular approaches, and implement them in Chainer, both in the official documentation and for the examples/ directory.
+
 ## Potential Mentors
 
 Crissman
@@ -26,7 +30,7 @@ Read current papers and implement the approach from the paper in Chainer to incr
 
 ## Why this is cool
 
-Increase the usability of a top tier machine learning framework. Deepen your own understanding of machine learning by helping explain it to others. Help users easily understand how to implement the model they’re looking for. Learn to work with self-documenting code in a large open-source project.
+Increase the usability of a top tier machine learning framework. Deepen your own understanding of machine learning by helping explain it to others. Help users easily understand how to implement the model they’re looking for. Learn to work with self-documenting code in a large open-source project. Build relationships with coders in a top tier startup in Japan.
 
 # Expand Chainer Primitive Operations
 
