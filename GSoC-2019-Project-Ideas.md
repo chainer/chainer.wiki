@@ -14,8 +14,6 @@ For coding on Chainer, a solid basis in Python coding will be required. Experien
 
 # Projects:
 
-[[TOC]]
-
 # Expand the Knowledge Base
 
 Assist in the updating of the Chainer documentation, which emphasis on improving the documentation within the code, such as the [function and link descriptions](https://github.com/chainer/chainer/issues/2182) and [chains documentation](https://github.com/chainer/chainer/issues/5039).
