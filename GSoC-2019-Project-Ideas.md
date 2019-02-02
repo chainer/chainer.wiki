@@ -1,5 +1,3 @@
-GSoC 2019
-
 # Chainer
 
 Chainer is a Deep Learning framework that pioneered the Define-by-Run approach, which enables simpler code and in-context debugging.
