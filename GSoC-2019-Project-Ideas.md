@@ -10,8 +10,6 @@ ChainerX is the next generation of the Chainer code that is currently being inte
 
 For coding on Chainer, a solid basis in Python coding will be required. Experience working with Git and github.com will also be useful. ChainerX is written in C++, so coding experience in C++ will also be necessary.
 
-# Projects:
-
 # Expand the Knowledge Base
 
 Assist in the updating of the Chainer documentation, which emphasis on improving the documentation within the code, such as the [function and link descriptions](https://github.com/chainer/chainer/issues/2182) and [chains documentation](https://github.com/chainer/chainer/issues/5039).
@@ -64,7 +62,7 @@ Try implementing one of the operators to learn the workflow for adding a new dif
 
 ## Why this is cool
 
-Learn how a deep learning framework is implemented, and learn techniques for it. Build relationships with coders in a top tier startup in Japan.
+Learn how a deep learning framework is implemented, and learn techniques for it. Find out what the latest primitive operations are and how to implement them. Build relationships with coders in a top tier startup in Japan.
 
 # Expand ChainerX Ops
 
@@ -102,7 +100,7 @@ Pick one of the operators from a pool of candidate operators to add. Try impleme
 
 ## Why this is cool
 
-Learn how to implement fast calculations on multidimensional arrays. Build relationships with coders in a top tier startup in Japan.
+Help convert a python-based Deep Learning framework into a C++ one. Implement fast calculations on multidimensional arrays. Build relationships with coders in a top tier startup in Japan.
 
 # Implement LSTM on ChainerX
 
@@ -168,7 +166,7 @@ You need know:
 
 ## Why this is cool
 
-* This project provides an opportunity to learn in-depth usage of the cutting-edge C++ machine learning framework. You will also learn how to write a good documentation for ML beginners. Build relationships with coders in a top tier startup in Japan.
+This project provides an opportunity to learn in-depth usage of the cutting-edge C++ machine learning framework. Learn how to write a good documentation for ML beginners. Build relationships with coders in a top tier startup in Japan.
 
 # ChainerX Language Binding
 
@@ -204,7 +202,9 @@ You need know:
 
 * Provides an opportunity to learn the basics of interop between languages.
 
-* Helps a number of users of the language to benefit from the fast ML framework.
+* Increase the coverage of a fast ML framework
+
+* Expand the tools available to the language you want to write a binding for
 
 * Build relationships with coders in a top tier startup in Japan.
 
@@ -254,6 +254,4 @@ Prerequisites also depend on your interest. Example requirements are
 
 ## Why this is cool
 
-Learn the structure of a compiler stack which spans on broad computer science areas.
-
-You can choose which part of the compiler stack to work on. Build relationships with coders in a top tier startup in Japan.
+Learn the structure of a compiler stack which spans on broad computer science areas. Choose which part of the compiler stack to work on. Build relationships with coders in a top tier startup in Japan.
