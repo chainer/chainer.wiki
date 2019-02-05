@@ -11,19 +11,19 @@ ChainerX is the next generation of the Chainer code that is currently being inte
 For coding on Chainer, a solid basis in Python coding will be required. Experience working with Git and github.com will also be useful. ChainerX is written in C++, so coding experience in C++ will also be necessary.
 
 ## Projects
-[Expand the Knowledge Base](Expand_the_Knowledge_Base)
+[Expand the Knowledge Base](expand_the_knowledge_base)
 
-[Expand Chainer Primitive Operations](Expand_Chainer_Primitive_Operations)
+[Expand Chainer Primitive Operations](expand_chainer_primitive_operations)
 
-[Expand ChainerX Ops](Expand_ChainerX_Ops)
+[Expand ChainerX Ops](expand_chainerx_ops)
 
-[Implement LSTM on ChainerX](Implement_LSTM_on_ChainerX)
+[Implement LSTM on ChainerX](implement_lstm_on_chainerx)
 
-[ChainerX C++ API Tutorial](ChainerX_C++_API_Tutorial)
+[ChainerX C++ API Tutorial](chainerx_c++_api_tutorial)
 
-[ChainerX Language Binding](ChainerX_Language_Binding)
+[ChainerX Language Binding](chainerx_language_binding)
 
-[Expand Chainer Compiler Coverage](Expand_Chainer_Compiler_Coverage)
+[Expand Chainer Compiler Coverage](expand_chainer_compiler_coverage)
 
 # Expand the Knowledge Base
 
