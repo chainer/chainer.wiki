@@ -1,6 +1,6 @@
 # Chainer
 
-Chainer is a Deep Learning framework that pioneered the Define-by-Run approach, which enables simpler code and in-context debugging.
+Chainer is a powerful, flexible and intuitive deep learning framework. Chainer supports CUDA computation. It only requires a few lines of code to leverage a GPU. It also runs on multiple GPUs with little effort.
 
 # ChainerX
 
