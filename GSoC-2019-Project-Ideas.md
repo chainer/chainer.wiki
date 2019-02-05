@@ -19,7 +19,7 @@ For coding on Chainer, a solid basis in Python coding will be required. Experien
 
 [Implement LSTM on ChainerX](#implement-lstm-on-chainerx)
 
-[ChainerX C++ API Tutorial](#chainerx-c++-api-tutorial)
+[ChainerX C++ API Tutorial](#chainerx-c-api-tutorial)
 
 [ChainerX Language Binding](#chainerx-language-binding)
 
