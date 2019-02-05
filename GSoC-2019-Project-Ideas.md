@@ -1,4 +1,4 @@
-# Chainer
+  # Chainer
 
 Chainer is a powerful, flexible, and intuitive deep learning framework. Chainer supports CUDA computation. It only requires a few lines of code to leverage a GPU. It also runs on multiple GPUs with little effort.
 
@@ -9,6 +9,21 @@ ChainerX is the next generation of the Chainer code that is currently being inte
 ## Getting Started
 
 For coding on Chainer, a solid basis in Python coding will be required. Experience working with Git and github.com will also be useful. ChainerX is written in C++, so coding experience in C++ will also be necessary.
+
+## Projects
+[Expand the Knowledge Base](Expand_the_Knowledge_Base)
+
+[Expand Chainer Primitive Operations](Expand_Chainer_Primitive_Operations)
+
+[Expand ChainerX Ops](Expand_ChainerX_Ops)
+
+[Implement LSTM on ChainerX](Implement_LSTM_on_ChainerX)
+
+[ChainerX C++ API Tutorial](ChainerX_C++_API_Tutorial)
+
+[ChainerX Language Binding](ChainerX_Language_Binding)
+
+[Expand Chainer Compiler Coverage](Expand_Chainer_Compiler_Coverage)
 
 # Expand the Knowledge Base
 
