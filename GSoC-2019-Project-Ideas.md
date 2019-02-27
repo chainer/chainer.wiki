@@ -41,11 +41,9 @@ Add additional examples to the Chainer zoo by looking at recent papers or popula
 
 You need know:
 
-Python
-
-Machine learning code basics
-
-Sphinx-docs (optional)
+* Python
+* Machine learning code basics
+* Sphinx-docs (optional)
 
 ## First Steps
 
@@ -86,7 +84,6 @@ ChainerX is a versatile ndarray implementation with special support of deep lear
 Operators that are good to work on in this GSoC project include:
 
 * Operators provided by Chainer but still lacking in ChainerX (see `chainer.functions` module for the full list of functions that Chainer is providing)
-
 * NumPy APIs that are lacking in ChainerX (indexing, shape/stride manipulation, math functions, linear algebra routines, statistics routines, random number generator and probability distributions, FFT, sparse matrix)
 
 ## Mentors
@@ -100,11 +97,8 @@ Operators that are good to work on in this GSoC project include:
 You need know:
 
 * C++
-
 * Python
-
 * Numpy
-
 * Machine learning code basics (backpropagation)
 
 ## First Steps
@@ -132,11 +126,8 @@ Recurrent neural networks (RNN) have become common in neural networks that proce
 You need know:
 
 * C++
-
 * Python
-
 * Numpy
-
 * Machine learning code basics (LSTM)
 
 ## First Steps
@@ -168,15 +159,12 @@ ChainerX targets not only Python users, but also C++ users who need the best per
 You need know:
 
 * C++
-
 * Machine Learning
 
 ## First Steps
 
 * Look through Chainer Python Tutorial.
-
 * Learn ChainerX C++ API.
-
 * Write the tutorial. You may follow the line of existing tutorials but may also include your ideas to make it more easier to understand for ML beginners.
 
 ## Why this is cool
@@ -200,27 +188,20 @@ As the field of deep learning is expanding from researches to deployment, we wou
 You need know:
 
 * C and C++
-
 * Any other language that you want to write a binding for, e.g. Rust, Go, JavaScript (Node.js), Ruby, C#, Java, Scala, Swift.
 
 ## First Steps
 
 * Decide the language for which you want to write the binding. Consider the typical use-cases of deep learning using that language, as well as the population of users.
-
 * Learn ChainerX C++ API.
-
 * Check out ChainerX Python Examples.
-
 * Learn how to write a binding in the language you decided.
 
 ## Why this is cool
 
 * Provides an opportunity to learn the basics of interop between languages.
-
 * Increase the coverage of a fast ML framework
-
 * Expand the tools available to the language you want to write a binding for
-
 * Build relationships with coders in a top tier startup in Japan.
 
 # Expand Chainer Compiler Coverage
@@ -228,15 +209,10 @@ You need know:
 Chainer-compiler is an experimental compiler stack to make chainer models deployable and run faster. Since the project is fairly young, its coverage is not as good as Chainer’s. This project spans a bunch of areas. You would choose one of these areas and expand the coverage of the area. Example goals are
 
 * Map more Python functions to ONNX (e.g., chainer/functions/activation)
-
 * Map ONNX ops to ChainerX routines (e.g., Tile)
-
 * Define gradient for ops
-
 * Implement complex Python feature such as break
-
 * Run BERT/Transformer with chainer-compiler
-
 * Translate ONNX model to TensorRT (or other NN backends)
 
 but we could find other goals together.
@@ -254,17 +230,13 @@ The difficulty depends on the theme you will work on. The first three example to
 Prerequisites also depend on your interest. Example requirements are
 
 * Python or C++
-
 * Chainer or ONNX
-
 * Machine learning code basics
 
 ## First Steps
 
 * Learn how chainer compiler works. We should admit the code is not easy to understand and we have almost no documents. Please feel free to ask any questions!
-
 * Find an area you are interested in. Again, feel free to contact us. If you tell us your background, we could suggest a few example topics.
-
 * Learn Python AST, ONNX, or ChainerX, depending your topic.
 
 ## Why this is cool
