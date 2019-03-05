@@ -10,6 +10,8 @@ ChainerX is the next generation of the Chainer code that is currently being inte
 
 For coding on Chainer, a solid basis in Python coding will be required. Experience working with Git and github.com will also be useful. ChainerX is written in C++, so coding experience in C++ will also be necessary.
 
+To contact the mentors, please join the [Chainer Slack workspace](https://bit.ly/join-chainer-slack)
+
 ## Projects
 [Expand the Knowledge Base](#expand-the-knowledge-base)
 
