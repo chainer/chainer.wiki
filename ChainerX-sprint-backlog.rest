@@ -1,0 +1,97 @@
+
+
+In the following explanation, *a task* may refer to either *a PR*, *an issue*, or *a card*.
+
+Intended audience
+=================
+This document mainly targets internal contributors.
+
+[TODO: Add a section for external contributors.]
+
+Lanes
+=====
+`The sprint backlog <https://github.com/chainer/chainer/projects/2>`_ consists of multiple *lanes*.
+
+To Do
+  Tasks that are not taken yet.
+  This lane is broken into two parts:
+
+  * **ToDo**: Tasks planned to be done in the current sprint.
+  * **Pending**: Tasks not in the current sprint. May include unpolished ideas.
+
+In Progress
+  Tasks that are taken.
+  This lane is also broken into two parts:
+
+  * **In Progress**: Taken and someone is working on it.
+  * **PR Ongoing**: Being reviewed.
+
+Needs Changes
+  Tasks (mainly PRs) that needs changes.
+  This includes PRs after review.
+
+Ready to Review
+  Tasks (mainly PRs) that needs a review.
+
+Reviewing
+  Tasks (mainly PRs) that are being reviewed.
+
+Waiting for CI
+  PRs that are approved in the review and waiting for CI to pass.
+
+Done
+  Tasks that are merged or finished.
+
+Workflow
+========
+
+Creating a task
+---------------
+`Product backlog items <https://docs.google.com/spreadsheets/d/1daitXlRhHu7eZENFUs1cHw8o12rmA8bvudUQ0Yof8Jc/>`_ are broken into tasks. Those tasks are put into the *ToDo* lane.
+
+You may also create arbitrary tasks that you think are needed. You should at the same time share the idea behind it with the team. Depending on the emergency, it may be in the *ToDo* or the *Pending* lane.
+
+Taking a task
+-------------
+
+* Take a task from the *ToDo* lane.
+    - If no task in the lane can be taken immediately, you may also take one from the *Pending* lane.
+
+* If the task was a card, and it fits as a GitHub issue, convert it to an issue.
+
+* Move the taken task (card or issue) to the *In Progress* lane.
+
+* You may also submit a WIP PR. Put it in the *In Progress* lane.
+
+Submitting a PR
+---------------
+
+* Submit a PR pointing to the issue.
+
+* Put the PR in the *Ready to Review* lane.
+
+* Move the issue to the *PR Ongoing* lane.
+
+
+Review
+------
+
+* Take a PR (either no one is assigned or you're already assigned) in the *Ready to Review* lane.
+
+* Assign yourself.
+
+* Move the PR to the *Reviewing* lane.
+
+* After review, 
+    - If any changes are needed, leave comments and move the PR to the *Needs Changes* lane.
+    - If it looks OK, trigger the CI and move the PR to the *Waiting for CI* lane.
+
+Merge
+-----
+
+* Once CI passes in a PR in the *Waiting for CI* lane, the assignee must merge the PR and move it to the *Done* lane (usually automatically done).
+
+
+Miscellaneous Rules
+===================
+[TODO]
