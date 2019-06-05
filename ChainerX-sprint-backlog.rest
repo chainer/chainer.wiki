@@ -56,7 +56,7 @@ Taking a task
 
 * Take a task from the *ToDo* lane.
 
-  - If no task in the lane can be taken immediately, you may also take one from the *Pending* lane.
+  - If no task in the lane can be taken immediately, you may also take one from the *Pending* lane. In this case, declare in the team that you're taking the task.
 
 * If the task was a card, and it fits as a GitHub issue, convert it to an issue.
 
@@ -99,7 +99,7 @@ Miscellaneous Rules
 * **PR dependency**: If a PR depends on another, 
 
   * Put ``blocking`` label to the PR depended on.
-  * Put ``[depend #xxx]`` prefix to the title of the depending PR.
+  * Put ``[depend #xxx]`` prefix to the title of the depending PR (where ``xxx`` is the other PR number).
   * Keep the depending PR in the *Needs Changes* lane, even if it's complete in its own.
 
 * **Long-standing tasks**: In sprint review, we check every ongoing tasks to see if they're long-standing (more than 1 week after taken). We put ``chainerx-long`` label to such tasks.
