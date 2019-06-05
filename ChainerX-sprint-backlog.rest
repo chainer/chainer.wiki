@@ -55,7 +55,8 @@ Taking a task
 -------------
 
 * Take a task from the *ToDo* lane.
-    - If no task in the lane can be taken immediately, you may also take one from the *Pending* lane.
+
+  - If no task in the lane can be taken immediately, you may also take one from the *Pending* lane.
 
 * If the task was a card, and it fits as a GitHub issue, convert it to an issue.
 
@@ -82,8 +83,9 @@ Review
 * Move the PR to the *Reviewing* lane.
 
 * After review, 
-    - If any changes are needed, leave comments and move the PR to the *Needs Changes* lane.
-    - If it looks OK, trigger the CI and move the PR to the *Waiting for CI* lane.
+
+  - If any changes are needed, leave comments and move the PR to the *Needs Changes* lane.
+  - If it looks OK, trigger the CI and move the PR to the *Waiting for CI* lane.
 
 Merge
 -----
