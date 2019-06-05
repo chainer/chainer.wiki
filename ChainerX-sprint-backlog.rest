@@ -72,7 +72,6 @@ Submitting a PR
 
 * Move the issue to the *PR Ongoing* lane.
 
-
 Review
 ------
 
@@ -94,4 +93,11 @@ Merge
 
 Miscellaneous Rules
 ===================
-[TODO]
+
+* **PR dependency**: If a PR depends on another, 
+
+  * Put ``blocking`` label to the PR depended on.
+  * Put ``[depend #xxx]`` prefix to the title of the depending PR.
+  * Keep the depending PR in the *Needs Changes* lane, even if it's complete in its own.
+
+* **Long-standing tasks**: In sprint review, we check every ongoing tasks to see if they're long-standing (more than 1 week after taken). We put ``chainerx-long`` label to such tasks.
