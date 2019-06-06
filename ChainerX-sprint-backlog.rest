@@ -27,17 +27,17 @@ In Progress
   * **PR Ongoing**: Being reviewed. Mainly issues that have separate accompanying PRs.
 
 Needs Changes
-  Tasks (mainly PRs) that needs changes.
+  Tasks (mainly PRs) that need changes.
   This includes PRs after review.
 
 Ready to Review
-  Tasks (mainly PRs) that needs a review.
+  Tasks (mainly PRs) that need a review.
 
 Reviewing
   Tasks (mainly PRs) that are being reviewed.
 
 Waiting for CI
-  PRs that have been reviewed, approved and waiting for CI to pass before being merged.
+  PRs that have been reviewed, approved and are waiting for CI to pass before being merged.
 
 Done
   Tasks that are merged or finished.
@@ -49,14 +49,14 @@ Creating a task
 ---------------
 `Product backlog items <https://docs.google.com/spreadsheets/d/1daitXlRhHu7eZENFUs1cHw8o12rmA8bvudUQ0Yof8Jc/>`_ are broken into tasks. Those tasks are put into the *ToDo* lane.
 
-You may also create arbitrary tasks that you think are needed. You should at the same time share the idea behind it with the team. Depending on the emergency, it may be in the *ToDo* or the *Pending* lane.
+You may also create arbitrary tasks that you think are needed. You should at the same time share the idea behind it with the team. It can depending on the emergency be placed in either of the *ToDo* or the *Pending* lane.
 
 Taking a task
 -------------
 
 * Take a task from the *ToDo* lane.
 
-  - If no task in the lane can be taken immediately, you may also take one from the *Pending* lane. In this case, declare in the team that you're taking the task.
+  - If no task in the lane can be taken immediately, you may also take one from the *Pending* lane. In this case, share with the team that you're taking the task.
 
 * If the task was a card, and it fits as a GitHub issue, convert it to an issue.
 
