@@ -98,8 +98,9 @@ Miscellaneous Rules
 
 * **PR dependency**: If a PR depends on another, 
 
-  * Put ``blocking`` label to the PR depended on.
-  * Put ``[depend #xxx]`` prefix to the title of the depending PR (where ``xxx`` is the other PR number).
+  * Put the ``blocking`` label on the PR depended on.
+  * Put a ``[depend #xxx]`` prefix to the title of the depending PR (where ``xxx`` is the other PR number).
   * Keep the depending PR in the *Needs Changes* lane, even if it's complete in its own.
+  * When the depended PR is merged, remove the ``blocking`` label and the ``[depend #xxx]`` prefix. This should in general be done by the depending PR author.
 
 * **Long-standing tasks**: In sprint review, we check every ongoing tasks to see if they're long-standing (more than 1 week after taken). We put ``chainerx-long`` label to such tasks.
