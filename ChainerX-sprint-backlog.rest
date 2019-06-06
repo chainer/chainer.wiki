@@ -24,7 +24,7 @@ In Progress
   This lane is also broken into two parts:
 
   * **In Progress**: Taken and someone is working on it.
-  * **PR Ongoing**: Being reviewed.
+  * **PR Ongoing**: Being reviewed. Mainly issues that have separate accompanying PRs.
 
 Needs Changes
   Tasks (mainly PRs) that needs changes.
@@ -37,7 +37,7 @@ Reviewing
   Tasks (mainly PRs) that are being reviewed.
 
 Waiting for CI
-  PRs that are approved in the review and waiting for CI to pass.
+  PRs that have been reviewed, approved and waiting for CI to pass before being merged.
 
 Done
   Tasks that are merged or finished.
