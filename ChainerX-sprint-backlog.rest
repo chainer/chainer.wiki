@@ -4,9 +4,7 @@ In the following explanation, *a task* may refer to either *a PR*, *an issue*, o
 
 Intended audience
 =================
-This document mainly targets internal contributors.
-
-[TODO: Add a section for external contributors.]
+This document targets internal contributors.
 
 Lanes
 =====
