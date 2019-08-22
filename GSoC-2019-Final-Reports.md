@@ -1,5 +1,0 @@
-# Chainer
-- 
-
-# ChainerX
--
