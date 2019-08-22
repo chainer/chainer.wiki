@@ -6,7 +6,7 @@
 
 ## Expand ChainerX Ops: Differentiable Linear Algebra
 
-- [Final report (TBA)](https://summerofcode.withgoogle.com)
+- [Final report](https://gist.github.com/IvanYashchuk/5655fec951a1b3749a9b6fa57246842c)
 
 ## Recurrent Neural Networks for ChainerX
 
