@@ -10,4 +10,4 @@
 
 ## Recurrent Neural Networks for ChainerX
 
-- [Final report (TBA)](https://summerofcode.withgoogle.com)
+- [Final report](https://medium.com/@adidolkar123/gsoc-2019-summary-building-rnns-for-chainerx-cbe0bcfa13ab)
